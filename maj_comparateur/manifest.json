@@ -1,13 +1,13 @@
 {
   "app": "comparateur",
-  "build": 19,
+  "build": 21,
   "version": "1.0.38",
-  "sha256": "465f83a6c3dc13fa964c64f2a8d81b48b8b3264324e7b5aeb8cbaaeaa1921b4a",
-  "date": "2026-12-02 08:06:28",
+  "sha256": "939c750f89be6805834a23170cde881ad8be7f05c7b0ba4d5d93be66833c7c3c",
+  "date": "2026-12-02 09:11:57",
   "notes": "",
   "stockage": "source",
   "python": "3.12",
-  "expire_le": "2027-01-01",
+  "expire_le": "2026-12-31",
   "fonctionnalites": [
     "liste_ecole_memorisee",
     "recherche",
