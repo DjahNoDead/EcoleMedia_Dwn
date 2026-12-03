@@ -1,12 +1,12 @@
 {
   "app": "telechargeur",
-  "build": 27,
+  "build": 28,
   "version": "1.0.26",
-  "sha256": "44fc18f9ad1f3880068ac0ab8f09a31135a8c6404c4c13e5c93b2340d2bf2776",
-  "date": "2026-12-03 08:08:17",
+  "sha256": "c1595e5583544bcab54a4e6ec2529a7fa32f1dba7e1d4169a2edf68e6eb34db4",
+  "date": "2026-12-03 15:16:07",
   "notes": "",
-  "stockage": "source",
+  "stockage": "bytecode",
   "python": "3.12",
-  "expire_le": "2027-01-01",
+  "expire_le": "",
   "fonctionnalites": []
 }
