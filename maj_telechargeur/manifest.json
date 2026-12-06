@@ -1,9 +1,9 @@
 {
   "app": "telechargeur",
-  "build": 11,
-  "version": "1.0.30",
-  "sha256": "b9b5a6d5707f366bddf7aedb7fdeb40ef29cba30a6950c5daa5bc45e7d8aa76b",
-  "date": "2026-12-05 19:35:42",
+  "build": 13,
+  "version": "1.0.32",
+  "sha256": "b4251634c86ab528a44dd50a01a356a4a0b2219ea71a4ea8a9a8bcb948a62e4e",
+  "date": "2026-12-06 02:35:23",
   "notes": "",
   "stockage": "source",
   "python": "3.12",
