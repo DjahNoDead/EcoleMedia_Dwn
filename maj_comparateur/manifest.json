@@ -1,9 +1,9 @@
 {
   "app": "comparateur",
-  "build": 20,
-  "version": "1.0.47",
-  "sha256": "3ec02ad0c85aba13c7411c08999965aa231b98beff7e13527caf6c13bd6b12d0",
-  "date": "2026-12-07 23:08:24",
+  "build": 22,
+  "version": "1.0.48",
+  "sha256": "ee12990632de846bb996f55774bab6ca72bffeef2f20edc267b75535ce8aa15e",
+  "date": "2026-12-07 23:49:48",
   "notes": "",
   "stockage": "source",
   "python": "3.12",
