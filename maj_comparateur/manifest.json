@@ -1,13 +1,13 @@
 {
   "app": "comparateur",
-  "build": 18,
-  "version": "1.0.46",
-  "sha256": "cfb3a9c6788f3ad58dc8366dd4acedd0080db38692058a099c6a494a664af7e2",
-  "date": "2026-12-07 13:50:23",
+  "build": 20,
+  "version": "1.0.47",
+  "sha256": "3ec02ad0c85aba13c7411c08999965aa231b98beff7e13527caf6c13bd6b12d0",
+  "date": "2026-12-07 23:08:24",
   "notes": "",
   "stockage": "source",
   "python": "3.12",
-  "expire_le": "2027-01-31",
+  "expire_le": "2027-01-01",
   "fonctionnalites": [
     "photos_eleves",
     "listes_de_classes",
